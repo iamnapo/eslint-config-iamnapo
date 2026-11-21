@@ -29,7 +29,6 @@ const config = (isJsx = false) =>
 			"@stylistic/brace-style": ["error", "1tbs", { allowSingleLine: true }],
 			"@stylistic/comma-spacing": "error",
 			"@stylistic/function-call-spacing": "error",
-			"@stylistic/function-paren-newline": ["error", "consistent"],
 			"@stylistic/indent": ["error", "tab", { SwitchCase: 1 }],
 			"@stylistic/keyword-spacing": "error",
 			"@stylistic/lines-between-class-members": "error",
@@ -64,7 +63,6 @@ const config = (isJsx = false) =>
 				},
 			],
 			"@stylistic/no-multiple-empty-lines": ["error", { max: 1 }],
-			"@stylistic/object-curly-spacing": ["error", "always"],
 			"@stylistic/padding-line-between-statements": [
 				"error",
 				{ blankLine: "always", prev: "multiline-block-like", next: "*" },
